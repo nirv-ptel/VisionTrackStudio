@@ -1,0 +1,54 @@
+# ============================================================================
+#  VisionTrack Studio - only the CODE goes to GitHub.
+#
+#  This file works the other way round: EVERYTHING is ignored first, then only
+#  the code files listed below are allowed. So a new video, image, model, zip,
+#  project, log or any new folder is never added by mistake.
+#
+#  Not in git (made again on every PC, or personal data):
+#    .venv (setup.bat)   weights (downloaded by the app)   projects   runs
+#    logs   settings.json   samples   tools/route/jobs + work   _claude_tmp
+#
+#  Made a NEW code folder at the top level? Add a line  !/foldername/  below.
+# ============================================================================
+
+# ---- 1) ignore everything in this folder ...
+/*
+
+# ---- 2) ... except the code at the top level
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/*.py
+!/*.bat
+!/app/
+!/packaging/
+!/tools/
+
+# ---- 3) app/ : Python source + the app icon only
+/app/**
+!/app/**/
+!/app/**/*.py
+!/app/assets/icon.ico
+!/app/assets/icon.png
+
+# ---- 4) packaging/ : exe build recipe only
+/packaging/**
+!/packaging/*.spec
+!/packaging/*.txt
+
+# ---- 5) tools/ : scripts + the example route config only
+/tools/**
+!/tools/**/
+!/tools/**/*.py
+!/tools/**/*.bat
+!/tools/route/route_config.example.json
+# route job queue, work files and this PC's paths - never
+/tools/route/jobs/
+/tools/route/work/
+/tools/route/route_config.json
+
+# ---- 6) never, anywhere
+__pycache__/
+*.py[cod]

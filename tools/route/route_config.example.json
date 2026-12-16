@@ -1,0 +1,8 @@
+{
+  "_note": "Copy this file to route_config.json in the same folder and set the paths of THIS PC. route_config.json is not uploaded to GitHub.",
+  "videos": {
+    "p1": "D:\\LALSOT\\main\\part 1.mp4",
+    "p2": "D:\\LALSOT\\main\\part 2.mp4"
+  },
+  "base_model": "C:\\Users\\YOUR_NAME\\Documents\\railview model DB\\railview\\models\\model_20261129_102047.pt"
+}

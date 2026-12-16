@@ -1,0 +1,20 @@
+# Normal text files: stored with LF in git, Windows gets its usual line endings.
+* text=auto
+
+# .bat files must have Windows (CRLF) line endings or cmd.exe can mis-read them.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Python source keeps LF (as it is now), so nothing shows up as "changed" after a pull.
+*.py text eol=lf
+
+# Binary files: never touch them.
+*.pt binary
+*.ts binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.mp4 binary
+*.zip binary
+*.xlsx binary

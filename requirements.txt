@@ -1,0 +1,14 @@
+# VisionTrack Studio - Python dependencies (Python 3.10 - 3.14)
+# PyTorch is installed separately by setup.bat for the graphics card of the PC:
+#   NVIDIA -> CUDA build, Intel Arc -> XPU build, AMD Radeon RX 7000/9000 / Ryzen AI -> ROCm build, else CPU build
+ultralytics>=8.4.0
+PySide6>=6.7
+qtawesome>=1.3
+pyqtgraph>=0.13
+opencv-python>=4.8
+numpy
+pillow
+lap>=0.5.12
+openpyxl>=3.1
+psutil
+nvidia-ml-py
